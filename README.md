@@ -2,6 +2,14 @@
 
 A simple Node.js web app that answers students’ FAQs about a course with an attractive chat UI. It handles at least five FAQs (duration, fees, certification, mentor availability, learning mode) and optionally uses OpenAI for smarter fallback answers if an API key is provided.
 
+🌐 Live Demo
+
+🔗 Live Project: [https://faqs-chatbot.vercel.app/]
+
+📂 GitHub Repository: [https://github.com/JainAadeesh/FAQs-chatbot]
+
+📹 Demo Video: [https://drive.google.com/file/d/1_rIEWdWe8PgHeWbS1dBJ2EK5ko_BRxC1/view?usp=sharing]
+
 ### Features
 - Instant answers from a built‑in FAQ knowledge base
 - Optional AI fallback using OpenAI (set `OPENAI_API_KEY`)
